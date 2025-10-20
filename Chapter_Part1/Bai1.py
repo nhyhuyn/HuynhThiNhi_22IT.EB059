@@ -1,0 +1,5 @@
+strName = input('Enter a string: ')
+print('You entered: '+ strName )
+print('A upper string is: ' + strName.upper() )
+print('A title string is: ' + strName.title() )
+print('A lower string is: ' + strName.lower() )

@@ -1,0 +1,6 @@
+string = input('Enter your string: ')
+print('Your entered string: ')
+print('5 first character is: ' +  string[:5])
+print('5 last character is: ' + string[len(string)-5:])
+print(' print 4 strings on a line: '+ (string+' ')*4)
+print('print 4 strings on 4 line: \n' + (string + '\n ')*4 )

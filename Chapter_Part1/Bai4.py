@@ -1,0 +1,5 @@
+string = input('Enter a string: ')
+print('Your string has been entered: ' + string)
+replaceString = input('Enter a replace string ' )
+targetString = input('Enter a target string ')
+print('New string is: ' + string.replace(targetString, replaceString))
